@@ -1,0 +1,91 @@
+/* Page basics */
+body {
+    background-color: #0d0b16;
+    color: #e3d7ff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Center container */
+.main-card {
+    background: #1a1625;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 0 25px rgba(120, 56, 255, 0.25);
+    width: 90%;
+    max-width: 800px;
+}
+
+/* Chat bubbles */
+.user-msg, .bot-msg {
+    padding: 12px 18px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    max-width: 75%;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* User bubble - right aligned */
+.user-msg {
+    background: #7b2ff7;
+    color: white;
+    margin-left: auto;
+    text-align: right;
+    box-shadow: 0 0 10px rgba(138, 66, 255, 0.6);
+}
+
+/* Bot bubble - left aligned */
+.bot-msg {
+    background: #241d33;
+    border: 1px solid #7c4dff;
+    box-shadow: 0 0 10px rgba(120, 56, 255, 0.3);
+}
+
+/* Textarea styling */
+textarea {
+    background: #2a2438 !important;
+    color: #e3d7ff !important;
+    border: 1px solid #7c4dff;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+textarea:focus {
+    border: 1px solid #b28cff !important;
+    box-shadow: 0 0 15px rgba(178, 140, 255, 0.8) !important;
+}
+
+/* Purple AI button */
+.btn-ask {
+    background: linear-gradient(135deg, #7b2ff7, #9c6bff);
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.btn-ask:hover {
+    background: linear-gradient(135deg, #9c6bff, #7b2ff7);
+}
+
+/* Error message */
+.error-msg {
+    background: #ff3366;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Scrollable chat history area */
+.chat-box {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    padding-right: 10px;
+}
+
+/* Footer */

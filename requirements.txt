@@ -1,0 +1,4 @@
+Flask
+python-dotenv
+ai_assist_utils
+google-generativeai
